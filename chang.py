@@ -71,7 +71,7 @@ ax[1,0].set_ylim(-1,0.2)
 ax[0,1].set_ylim(-1,1)
 ax[1,1].set_ylim(-1,0.2)
 plt.tight_layout()
-plt.savefig("chang_fig_2.png")
+plt.savefig("plots/chang_fig_2.png")
 '''
 
 #Thompson limit
@@ -159,7 +159,7 @@ plt.grid()
 plt.ylim(0,1)
 plt.xlim(0,1)
 plt.tight_layout()
-plt.savefig("chang_bordoloi_3.png")
+plt.savefig("plots/chang_bordoloi_3.png")
 
 
 #Head-on collision
@@ -349,10 +349,10 @@ ax[1,1].set_xlabel("$\\bar{\\epsilon_1}$")
 #ax[0,1].set_ylim(0,0.25)
 #ax[1,1].set_ylim(0,0.1)
 plt.tight_layout()
-plt.savefig("chang_bordoloi_4.png")
+plt.savefig("plots/chang_bordoloi_4.png")
 
 #Monochromatic electrons
-'''X_o = 0
+X_o = 0
 def theta(theta_bar):
 	cos_theta = (np.cos(theta_bar) - B)/(1 - B*np.cos(theta_bar))
 	return np.arccos(cos_theta)
@@ -535,5 +535,4 @@ ax[1,0].set_ylim(0,0.04)
 ax[0,1].set_ylim(0,0.2)
 ax[1,1].set_ylim(0,0.08)
 plt.tight_layout()
-plt.savefig("chang_bordoloi_5.png")
-'''
+plt.savefig("plots/chang_bordoloi_5.png")
