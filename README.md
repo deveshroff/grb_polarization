@@ -1,6 +1,6 @@
-Porject Title: Prompt Phase Polarization in Gamma-Ray Bursts
-Guide: Dr Jagdish Chandra Joshi
-Institute: Aryabhatta Research Institute for Observational Sciences, Nainital
+Porject Title: Prompt Phase Polarization in Gamma-Ray Bursts\  
+Guide: Dr Jagdish Chandra Joshi\  
+Institute: Aryabhatta Research Institute for Observational Sciences, Nainital\
 
 Project Description: Gamma-ray Bursts (GRBs) are one of the most energetic events in our universe, with energy scales of
 the order ∼ 10^52 erg. They are transient objects lasting from milliseconds to several minutes, with the
