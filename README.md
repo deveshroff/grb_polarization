@@ -1,4 +1,4 @@
-# grb_polarization
+# Gamma-Ray Burst Polarization
 Project Title: *Prompt Phase Polarization in Gamma-Ray Bursts*    
 Guide: *Dr Jagdish Chandra Joshi*    
 Institute: *Aryabhatta Research Institute for Observational Sciences, Nainital*  
