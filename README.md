@@ -13,4 +13,4 @@ a meaningful method allowing us to analyze the spectra and draw information abou
 Polarization, through the Stokes parameters Q and U, encodes the preferred direction of the magnetic field projected on the plane of the sky and the
 degree of its coherence. 
 
-This GitHub repository contains relevant codes used for reproducing plots from various papers, as well as method to incorporate new electron distrubution for Compton Scattering as described in Bordoloi et al. 2026 and study the Polarization signature.
+This GitHub repository contains relevant codes used for reproducing plots from various papers, as well as method to incorporate new electron distribution for Compton Scattering as described in Bordoloi et al. 2026 and study the Polarization signature.
